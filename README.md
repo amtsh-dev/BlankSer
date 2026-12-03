@@ -1,5 +1,8 @@
 # BlankSer website (GitHub Pages)
 
+**Live:** https://vivek1383vivek-cell.github.io/BlankSer/
+**Repo:** https://github.com/vivek1383vivek-cell/BlankSer
+
 Single-page static site for BlankSer, with 8 browser-inspired theme modes.
 
 ## What's here
