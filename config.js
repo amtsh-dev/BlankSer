@@ -1,7 +1,7 @@
 /* Edit these two lines when you publish the site. */
 window.BS_SITE = {
   // Your repository URL. Leave empty to hide the GitHub nav link.
-  repo: 'https://github.com/vivek1383vivek-cell/BlankSer',
+  repo: '',
 
   // Where the Download buttons point. Local file = served from this site.
   // For a GitHub Release, use:

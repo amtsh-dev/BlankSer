@@ -1,9 +1,11 @@
-# BlankSer website (GitHub Pages)
+# Blankser website (GitHub Pages)
 
 **Live:** https://vivek1383vivek-cell.github.io/BlankSer/
 **Repo:** https://github.com/vivek1383vivek-cell/BlankSer
 
-Single-page static site for BlankSer, with 8 browser-inspired theme modes.
+Single-page static site for Blankser, with 8 browser-inspired theme modes.
+
+> GitHub always puts the account name in the `github.io` URL, so the address keeps the username. The page itself shows no username and the GitHub nav link is hidden.
 
 ## What's here
 
