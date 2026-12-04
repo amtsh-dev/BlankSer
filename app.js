@@ -87,8 +87,13 @@
   // Site config: download buttons + optional repo link.
   var config = window.BS_SITE || {};
   if (config.downloadUrl) {
-    Array.prototype.forEach.call(document.querySelectorAll('a[download]'), function (a) {
+    Array.prototype.forEach.call(document.querySelectorAll('a[download]:not(#apk-btn)'), function (a) {
       a.setAttribute('href', config.downloadUrl);
+    });
+  }
+  if (config.apkUrl) {
+    Array.prototype.forEach.call(document.querySelectorAll('#apk-btn'), function (a) {
+      a.setAttribute('href', config.apkUrl);
     });
   }
   var gh = document.getElementById('github-link');
@@ -97,9 +102,8 @@
     else gh.parentNode.removeChild(gh);
   }
 
-  // Copy the SHA256 when clicked.
-  var hash = document.querySelector('.hash');
-  if (hash) {
+  // Copy the SHA256 when clicked (Windows installer and APK hashes).
+  Array.prototype.forEach.call(document.querySelectorAll('.hash'), function (hash) {
     hash.style.cursor = 'pointer';
     hash.title = 'Click to copy SHA256';
     hash.addEventListener('click', function () {
@@ -111,7 +115,7 @@
         });
       }
     });
-  }
+  });
 
   applyTheme(storedTheme() || autoTheme(), false);
 })();

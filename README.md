@@ -13,7 +13,8 @@ Single-page static site for Blankser, with 8 browser-inspired theme modes.
 - `styles.css` — all theme palettes. Each `[data-theme="..."]` block is one theme.
 - `app.js` — theme switching, persistence, `T` keyboard shortcut, OS light/dark auto mode.
 - `config.js` — **edit this** to set your repo URL and download link.
-- `downloads/BlankSer-Setup-1.3.1.exe` — the Windows installer (80.7 MB).
+- `downloads/BlankSer-Setup-1.3.2.exe` — the Windows installer (80.7 MB).
+- `downloads/Blankser-1.0.0-debug.apk` — the Android WebView build (21 KB; uses the device's system WebView).
 
 Theme modes: Chrome-like, Firefox-like, Edge-like, Safari-like, Arc-like, Brave-like, Zen-like, Midnight (BlankSer neon). The mock browser preview recolors with the selected theme.
 
@@ -24,14 +25,15 @@ Open `config.js`:
 ```js
 window.BS_SITE = {
   repo: 'https://github.com/YOUR-USERNAME/BlankSer', // or '' to hide the GitHub link
-  downloadUrl: './downloads/BlankSer-Setup-1.3.1.exe',
+  downloadUrl: './downloads/BlankSer-Setup-1.3.2.exe',
+  apkUrl: './downloads/Blankser-1.0.0-debug.apk',
 };
 ```
 
 For a GitHub Release instead of shipping the 80 MB file in the repo, use:
 
 ```js
-downloadUrl: 'https://github.com/YOUR-USERNAME/BlankSer/releases/latest/download/BlankSer-Setup-1.3.1.exe'
+downloadUrl: 'https://github.com/YOUR-USERNAME/BlankSer/releases/latest/download/BlankSer-Setup-1.3.2.exe'
 ```
 
 and delete `site/downloads/`. Known limitation: GitHub Pages has a **100 MB per-file limit**; 80.7 MB fits, but a Release is cleaner.
